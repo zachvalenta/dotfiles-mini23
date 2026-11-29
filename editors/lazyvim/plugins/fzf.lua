@@ -1,8 +1,6 @@
-local function open_navigation_sidebars()
+local function open_symbol_sidebar()
     vim.schedule(function()
         vim.cmd("AerialOpen! left")
-        vim.cmd("Neotree filesystem reveal left")
-        vim.cmd("wincmd l")
         vim.cmd("wincmd l")
     end)
 end
@@ -24,7 +22,7 @@ return {
     },
     {
         "nvim-neo-tree/neo-tree.nvim",
-        init = open_navigation_sidebars,
+        init = open_symbol_sidebar,
         opts = {
             close_if_last_window = false,
             open_files_do_not_replace_types = { "terminal", "Trouble", "trouble", "qf", "aerial" },
