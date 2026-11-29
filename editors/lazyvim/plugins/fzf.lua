@@ -1,10 +1,3 @@
-local function open_symbol_sidebar()
-    vim.schedule(function()
-        vim.cmd("AerialOpen! left")
-        vim.cmd("wincmd l")
-    end)
-end
-
 local function set_aerial_highlights()
     local colors = { "#f38ba8", "#fab387", "#f9e2af", "#a6e3a1", "#94e2d5", "#89b4fa" }
     for i, color in ipairs(colors) do
@@ -22,7 +15,6 @@ return {
     },
     {
         "nvim-neo-tree/neo-tree.nvim",
-        init = open_symbol_sidebar,
         opts = {
             close_if_last_window = false,
             open_files_do_not_replace_types = { "terminal", "Trouble", "trouble", "qf", "aerial" },

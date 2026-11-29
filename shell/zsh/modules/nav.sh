@@ -20,7 +20,7 @@ alias dom="clear; cd_quiet $DOMAINS_DIR; t -d; jb"
 # alias sw="clear; cd_quiet $SW_DIR; { t 1 --color=always data; t 2 --color=always design; } | align_eza_size_columns; jb"
 alias sw="clear; cd_quiet $SW_DIR; t 2; jb"
 alias shu="cd_quiet $ZV_DIR/notes/bookcase; eza -al"
-alias lt="vim '+normal G$' $PER_DIR/worklogs/2026/11.md"
+alias lt="nvim '+normal G$' $PER_DIR/worklogs/2026/11.md"
 
 ###
 # PROJECTS
