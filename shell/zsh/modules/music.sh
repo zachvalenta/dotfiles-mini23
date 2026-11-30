@@ -1,3 +1,4 @@
+alias step="bat /Users/zach/Documents/zv/projects/music/stepladder/ladder.yaml"
 alias mh="rg -UA 11 'alias mh' $DOT_DIR/shell/zsh/rc.sh"
 alias int="rg -UNI '## intervals' -A 15 -B 1 $DOMAINS_DIR/art/music | glow -"
 alias hx="clear; rg -A 17 -B 1 '## chords' $DOMAINS_DIR/art/music/theory.md | glow -"

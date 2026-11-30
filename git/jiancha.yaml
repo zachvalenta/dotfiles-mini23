@@ -8,6 +8,11 @@ notes:
   bookcase:
     path: /Users/zach/Documents/zv/notes/bookcase
     sync: master
+
+contextual:
+  lifetime:
+    path: /Users/zach/Documents/zv/personal/.lifetime
+    sync: sprint
   worldview:
     path: /Users/zach/Documents/zv/personal/worldview
     sync: sprint
@@ -15,14 +20,14 @@ notes:
     path: /Users/zach/Documents/zv/personal/corkboard-tasks
     sync: main
 
-denv:
-  worklogs: /Users/zach/Documents/zv/personal/worklogs
+za:
   dot: /Users/zach/Documents/denv/dotfiles
+  card scan: /Users/zach/Documents/zv/projects/ml/card-scan
+  # worklogs: /Users/zach/Documents/zv/personal/worklogs
   # bin: /Users/zach/Documents/denv/bin
   # logs: /Users/zach/Documents/denv/logs
 
-projects:
-  card scan: /Users/zach/Documents/zv/projects/ml/card-scan
+# projects:
   # resume: /Users/zach/Documents/zv/projects/tools/resume-typst
   # tracer: /Users/zach/Documents/zv/projects/design/tracer-bullet
   # alt: /Users/zach/Documents/zv/projects/tools/altman
