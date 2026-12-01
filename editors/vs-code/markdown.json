@@ -31,6 +31,8 @@
             "desc:",
             "related: $1",
             "resources:",
+            "done:",
+            "todo:",
             "```"
         ]
     },
