@@ -23,6 +23,10 @@ contextual:
 za:
   dot: /Users/zach/Documents/denv/dotfiles
   card scan: /Users/zach/Documents/zv/projects/ml/card-scan
+  takeout: /Users/zach/Documents/zv/projects/contextual/takeout
+  hi-c: /Users/zach/Documents/zv/projects/music/hi-c
+  stepladder: /Users/zach/Documents/zv/projects/music/stepladder
+
   # worklogs: /Users/zach/Documents/zv/personal/worklogs
   # bin: /Users/zach/Documents/denv/bin
   # logs: /Users/zach/Documents/denv/logs
