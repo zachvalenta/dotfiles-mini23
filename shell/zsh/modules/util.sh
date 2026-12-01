@@ -10,7 +10,7 @@ alias fu="clear; rg -A 10 'death' $PER_DIR/logs/schedule.md | glow -"
 
 alias bpy="bpython -q"
 alias ipy="ipython"
-alias cppath='pwd | pbcopy'
+alias cfp='pwd | pbcopy'
 alias ic="imgcat"
 alias jl="jless -r"
 alias lg="lazygit"
