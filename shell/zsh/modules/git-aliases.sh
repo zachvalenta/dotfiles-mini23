@@ -51,3 +51,8 @@ alias gds="git ds"                      # diff staging area and repo
 alias ga="git add -A"                   # stage all
 alias gai="git ai"                      # stage interactive
 alias gt="git tag"                      # list tags
+
+function when(){
+    query="$1"
+    git log -S "$query" --pretty=format:"%h %ad %s" --date=short
+}
