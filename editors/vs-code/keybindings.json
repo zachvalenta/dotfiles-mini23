@@ -20,5 +20,6 @@
     { "key": "ctrl+b", "command": "workbench.action.toggleSidebarVisibility" },
 
     { "key": "cmd+i", "command": "md-shortcut.toggleItalic", "when": "editorTextFocus && markdownShortcuts:enabled" },
-    { "key": "cmd+b", "command": "md-shortcut.toggleBold", "when": "editorTextFocus && markdownShortcuts:enabled" }
+    { "key": "cmd+b", "command": "md-shortcut.toggleBold", "when": "editorTextFocus && markdownShortcuts:enabled" },
+    { "key": "ctrl+alt+cmd+shift+h", "command": "workbench.action.files.save" }
 ]
