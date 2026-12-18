@@ -16,7 +16,7 @@ alias dot="cd_quiet $DOT_DIR; t -d"
 # NOTES
 ###
 
-alias dom="clear; cd_quiet $DOMAINS_DIR; t -d; jb"
+alias dom="clear; cd_quiet $DOMAINS_DIR; t 2; jb"
 # alias sw="clear; cd_quiet $SW_DIR; { t 1 --color=always data; t 2 --color=always design; } | align_eza_size_columns; jb"
 alias sw="clear; cd_quiet $SW_DIR; t 2; jb"
 alias sha="clear; cd_quiet $SW_DIR/sand; t"
@@ -31,8 +31,8 @@ alias lt="cd_quiet $PER_DIR/.lifetime; nvim '+normal G$' logs/2026/12.md"
 
 alias xm="cd_quiet $ZV_DIR/projects; t 2"
 alias blog="cd_quiet $ZV_DIR/projects/design/ux/myblog; t 2"
-alias cv="cd_quiet $ZV_DIR/projects/tools/resume; t content; t src; t static"
-alias cvt="cd_quiet $ZV_DIR/projects/tools/resume-typst; t"
+alias cv="cd_quiet $ZV_DIR/projects/contextual/resume; t content; t src; t static"
+alias cvt="cd_quiet $ZV_DIR/projects/contextual/resume-typst; t"
 alias kd="cd_quiet /Users/zach/Documents/zv/projects/data/rdd; t"
 alias tb="clear; cd_quiet /Users/zach/Documents/zv/projects/design/tracer-bullet; t"
 alias fan="cd_quiet /Users/zach/Documents/zv/notes/cooking"

@@ -22,16 +22,19 @@ contextual:
 
 za:
   dot: /Users/zach/Documents/denv/dotfiles
-  takeout: /Users/zach/Documents/zv/projects/contextual/takeout
-  hi-c: /Users/zach/Documents/zv/projects/music/hi-c
-  stepladder: /Users/zach/Documents/zv/projects/music/stepladder
+  colligo: /Users/zach/Documents/zv/work/colligo/docs/eng
+  riab: /Users/zach/Documents/zv/projects/music/riab
 
   # worklogs: /Users/zach/Documents/zv/personal/worklogs
   # bin: /Users/zach/Documents/denv/bin
   # logs: /Users/zach/Documents/denv/logs
 
+  # alt: /Users/zach/Documents/zv/projects/tools/altman
+  # hi-c: /Users/zach/Documents/zv/projects/music/hi-c
+  # stepladder: /Users/zach/Documents/zv/projects/music/stepladder
+
 # projects:
+  # takeout: /Users/zach/Documents/zv/projects/contextual/takeout
   # resume: /Users/zach/Documents/zv/projects/tools/resume-typst
   # tracer: /Users/zach/Documents/zv/projects/design/tracer-bullet
-  # alt: /Users/zach/Documents/zv/projects/tools/altman
   # lifetime: /Users/zach/Documents/zv/personal/lifetime
