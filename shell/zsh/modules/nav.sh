@@ -31,6 +31,7 @@ alias lt="cd_quiet $PER_DIR/.lifetime; nvim '+normal G$' logs/2026/12.md"
 
 alias xm="cd_quiet $ZV_DIR/projects; t 2"
 alias blog="cd_quiet $ZV_DIR/projects/design/ux/myblog; t 2"
+alias t3="cd_quiet $ZV_DIR/projects/design/ux/take-3; t 2"
 alias cv="cd_quiet $ZV_DIR/projects/contextual/resume; t content; t src; t static"
 alias cvt="cd_quiet $ZV_DIR/projects/contextual/resume-typst; t"
 alias kd="cd_quiet /Users/zach/Documents/zv/projects/data/rdd; t"
