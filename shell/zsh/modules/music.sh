@@ -4,7 +4,6 @@
 
 alias muz="cd_quiet /Users/zach/Documents/zv/projects/music; ll"
 alias mus="cd_quiet /Users/zach/Documents/zv/notes/domains/art/music; t"
-alias riab="cd_quiet /Users/zach/Documents/zv/projects/music/riab; t"
 alias ge="cd $MAT_DIR/art/songwriting"
 
 ###

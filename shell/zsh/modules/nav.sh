@@ -22,8 +22,7 @@ alias sw="clear; cd_quiet $SW_DIR; t 2; jb"
 alias sha="clear; cd_quiet $SW_DIR/sand; t"
 alias shu="cd_quiet $ZV_DIR/notes/bookcase; eza -al"
 alias ltd="cd_quiet $PER_DIR/.lifetime/"
-alias lt="cd_quiet $PER_DIR/.lifetime; nvim '+normal G$' logs/2026/12.md"
-# alias lt="cd_quiet $PER_DIR/.lifetime/logs/2026; vsc 11.md"
+alias lt="cd_quiet $PER_DIR/.lifetime; nvim '+normal G$' logs/2027/01.md"
 
 ###
 # PROJECTS
@@ -39,7 +38,7 @@ alias tb="clear; cd_quiet /Users/zach/Documents/zv/projects/design/tracer-bullet
 alias fan="cd_quiet /Users/zach/Documents/zv/notes/cooking"
 alias ats="cd_quiet /Users/zach/Documents/zv/projects/tools/ats; t"
 alias li="cd_quiet /Users/zach/Documents/zv/notes/domains/stem/documentation/linkage; t"
-alias cs="cd_quiet /Users/zach/Documents/zv/work/colligo/docs/eng/tickets/card-scanning; t"
+alias cs="cd_quiet /Users/zach/Documents/zv/work/colligo/docs/eng/card-scan; t"
 
 ###
 # COLLIGO
