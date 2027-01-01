@@ -53,6 +53,7 @@ alias gai="git ai"                      # stage interactive
 alias gt="git tag"                      # list tags
 
 function when(){
+    # track down when you first started thinking about something
     query="$1"
     git log -S "$query" --pretty=format:"%h %ad %s" --date=short
 }

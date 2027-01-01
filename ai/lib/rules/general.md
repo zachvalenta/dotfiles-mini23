@@ -29,9 +29,3 @@ Do not install tools on your own. If you'd like to install something new, ask me
 * Give multiple options when it comes to solutions.
 * Back your claims up with specifics.
 
-## glossary
-
-* _rf_: refactor
-* _impl_: implement | implementation
-* _fs_: filesytem
-* _tlh_: top-level header (Markdown)

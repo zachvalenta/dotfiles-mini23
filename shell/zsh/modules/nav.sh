@@ -39,6 +39,7 @@ alias fan="cd_quiet /Users/zach/Documents/zv/notes/cooking"
 alias ats="cd_quiet /Users/zach/Documents/zv/projects/tools/ats; t"
 alias li="cd_quiet /Users/zach/Documents/zv/notes/domains/stem/documentation/linkage; t"
 alias cs="cd_quiet /Users/zach/Documents/zv/work/colligo/docs/eng/card-scan; t"
+alias yy="cd_quiet /Users/zach/Documents/zv/projects/music/babel/words; t"
 
 ###
 # COLLIGO
